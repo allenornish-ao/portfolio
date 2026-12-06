@@ -1,1 +1,1 @@
-This contains only the code source of my portfolio
+This contains only the source code of my portfolio
