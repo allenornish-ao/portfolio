@@ -1,0 +1,15 @@
+/* Initialize universal attributes */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Georgia", serif;
+    color: white;
+}
+
+body {
+    display: grid;
+    grid-template-rows: 0.15fr 2fr 0.15fr;
+    height: 100vh;
+    background-color: black;
+}
