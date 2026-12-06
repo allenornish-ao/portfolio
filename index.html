@@ -4,15 +4,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Main Description</title>
-    <link rel="stylesheet" href="../components/ui/page_style.css">
+    <title>Portfolio Allen Ornish 2026</title>
+    <link rel="stylesheet" href="components/ui/index.css">
 </head>
 
 <body>
-    <header></header>
+    <nav>
+        <a href="#intro">Introduction</a>
+        <a href="#formations">Formations et parcours</a>
+        <a href="#skills">Compétences</a>
+        <a href="#projects">Projets réalisés</a>
+        <a href="#interests">Centre d'intérèts</a>
+        <a href="#contacts">Contacts</a>
+    </nav>
+    <header id="intro">
+        <div class="title">
+            <div class="profile_picture">
+                <img src="public/assets/images/profile_picture.JPG" alt="A picture of myself" />
+            </div>
+            <h1>RAJAONARISON Allen Ornish</h1>
+            <div class="intro">
+                <p>Étudiant en <strong>2<sup>e</sup> année en
+                        Informatique de Gestion Génie Logiciel et Intelligence Artificielle</strong>
+                    à l'ISPM.
+                    Curieux et passionné du <strong>Développement Web</strong>, je donne vie chaque jour à mes
+                    connaissances
+                    à travers des projets web fonctionnels et créatifs.
+                </p>
+            </div>
+        </div>
+    </header>
+
     <main>
         <!-- FORMATIONS ET PARCOURS ACADEM -->
-        <section class="main_subject">
+        <section class="main_subject" id="formations">
             <h2>Formations et Parcours Académiques</h2>
             <div class="lists">
                 <ul>
@@ -31,7 +56,7 @@
         </section>
 
         <!-- COMPETENCES -->
-        <section class="main_subject">
+        <section class="main_subject" id="skills">
             <div class="skill_title">
                 <h2>Compétences</h2>
                 <p>Bases de la programmation, algorithmique, modélisation, et gestion de la base de données.</p>
@@ -52,7 +77,7 @@
         </section>
 
         <!-- PROJETS REALISES -->
-        <section class="main_subject">
+        <section class="main_subject" id="projects">
             <h2>Projets Réalisés</h2>
             <div class="exp_pro">
                 <h3>E-GESTION</h3>
@@ -65,14 +90,14 @@
             </div>
             <div class="exp_pro">
                 <div class="screenshot">
-                    <img src="../assets/images/e-gestion_ss.png"
-                        alt="Capture d'écran de l'interface du projet E-GESTION" />
+                    <img src="public/assets/images/e-gestion_ss.png"
+                        alt="Capture d'écran de l'interface du projet E-GESTION" width="200" height="200" />
                 </div>
             </div>
         </section>
 
         <!-- CENTRES D'INTERETS -->
-        <section class="main_subject">
+        <section class="main_subject" id="interests">
             <h2>Centres d'intérèts</h2>
             <div class="lists">
                 <ul>
@@ -83,8 +108,29 @@
             </div>
         </section>
     </main>
-    <footer>
 
+    <footer id="contacts">
+        <h2>Contacts</h2>
+        <div class="lists">
+            <ul>
+                <li>Tel: +261 34 14 478 84</li>
+                <li>E-mail: allenornish@gmail.com</li>
+                <li>
+                    Github:
+                    <a href="https://github.com/allenornish-ao" target="_blank">allenornish-ao</a>
+                </li>
+                <li>
+                    Facebook:
+                    <a href="https://www.facebook.com/share/1CoVjEYPP1/" target="_blank">@fb_Allen_Ornish</a>
+                </li>
+                <li>
+                    Instagram:
+                    <a href="https://www.instagram.com/allenornish?dmpr=MXRzMnM0d2ljcDRpZA=="
+                        target="_blank">@inst_Allen_Ornish
+                    </a>
+                </li>
+            </ul>
+        </div>
     </footer>
 </body>
 
