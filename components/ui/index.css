@@ -94,7 +94,7 @@ p {
     color: #c8c8c8;
 }
 
-/* section structure */
+/* sections' structure */
 .main_subject {
     display: grid;
     justify-items: center;
@@ -104,6 +104,15 @@ p {
 /* formations' section */
 #formations {
     grid-template-rows: 0.30fr 1fr;
+}
+
+#formations .lists ul {
+    width: 75%;
+}
+
+#formations .lists li {
+    font-size: 20px;
+    text-align: justify;
 }
 
 /* skills's section */
@@ -162,15 +171,15 @@ p {
     justify-items: center;
     align-items: center;
     height: 40%;
-    width: 50%;
+    width: 60%;
 }
 
 #exp_list li {
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: #333333;
-    width: 65%;
+    background-color: #101010;
+    width: 100%;
     height: 100%;
     border-radius: 50px;
     transition: 0.2s;
@@ -258,4 +267,66 @@ footer h2 {
 
 footer li {
     font-size: 18px;
+}
+
+/* social icons */
+footer .lists ul li img {
+    width: 30px;
+    height: 35px;
+    object-fit: contain;
+}
+
+#github_icon {
+    background-color: #ffffff;
+    width: 45px;
+    object-fit: cover;
+}
+
+#fb_icon {
+    background-color: #ffffff;
+    border-radius: 25px;
+    height: 29.5px;
+}
+
+footer .lists ul li {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+/* ----------------------------- */
+/* RESPONSIVENESS */
+@media (max-width: 1024px) {
+    #projects {
+        grid-template-rows: 0.35fr 2fr;
+    }
+}
+
+@media (max-width: 768px) {
+    nav {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        justify-items: center;
+        align-items: center;
+        gap: 15px;
+        height: 75px;
+    }
+
+    #formations {
+        grid-template-rows: 0.5fr 1fr;
+    }
+
+    /* #exp_list {
+        width: 80%;
+    } */
+}
+
+@media (max-width: 684px) {
+    #exp_list {
+        width: 95%;
+        height: 65%;
+    }
 }
