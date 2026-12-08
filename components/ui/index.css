@@ -40,9 +40,7 @@ footer {
 
 /* header */
 header {
-    height: 100vh;
     height: 100dvh;
-    scroll-snap-align: center;
 }
 
 .title {
@@ -135,9 +133,6 @@ main {
 }
 
 /* about-me content structure */
-#about {
-    scroll-snap-align: center;
-}
 
 .about-me_content {
     display: flex;
@@ -186,9 +181,6 @@ main {
 }
 
 /* projects */
-#projects {
-    scroll-snap-align: center;
-}
 
 .projects_content {
     display: flex;
@@ -218,9 +210,6 @@ main {
 }
 
 /* contacts */
-#contacts {
-    scroll-snap-align: center;
-}
 
 footer {
     display: flex;
