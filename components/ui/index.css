@@ -167,7 +167,7 @@ main {
     color: #7f7f7f;
 }
 
-#interests-list {
+.regular-list {
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
@@ -175,7 +175,7 @@ main {
     gap: 15px;
 }
 
-#interests-list li {
+.regular-list li {
     font-size: 16px;
     color: #7f7f7f;
 }
