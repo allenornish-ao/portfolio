@@ -1,390 +1,312 @@
-/* Initialize universal attributes */
+/* hotfix */
+img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+/* universal attribute */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: "Georgia", serif;
+    font-family: "Gill Sans", sans-serif;
     color: white;
 }
 
-html {
-    scroll-snap-type: y mandatory;
-    scroll-behavior: smooth;
-}
-
-/* main structure of the page */
 body {
     display: grid;
     grid-template-rows: auto;
+    gap: 100px;
     background-color: black;
-    overflow: auto;
+    padding: 5px;
 }
 
-body::-webkit-scrollbar {
+html {
+    scroll-behavior: smooth;
+    scroll-snap-type: y proximity;
+}
+
+html::-webkit-scrollbar {
     display: none;
 }
 
+/* main structure */
 header,
-main .main_subject,
+main,
 footer {
+    width: 100%;
+}
+
+/* header */
+header {
     height: 100vh;
+    height: 100dvh;
     scroll-snap-align: center;
 }
 
-/* HEADER------------- */
-header {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 5%;
-    position: inherit;
-}
-
-/* navbar */
-nav {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-    height: 40px;
-    width: 100%;
-    padding: 1%;
-    background-color: #333333;
-    border-radius: 5px;
-    position: fixed;
-}
-
-/* navbar elements */
-nav a {
-    color: white;
-    text-decoration: none;
-    font-size: 17px;
-}
-
-/* title */
 .title {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 20px;
-    height: 100%;
-}
-
-/* image */
-.profile_picture {
-    width: 200px;
-    height: 200px;
-}
-
-.profile_picture img {
+    gap: 15px;
     width: 100%;
     height: 100%;
-    object-fit: cover;
-    border-radius: 200px;
 }
 
-/* introduction */
-.intro {
-    width: 45%;
-    text-align: justify;
+h1 {
+    text-align: center;
+}
+
+#profile_picture {
+    width: fit-content;
+    height: fit-content;
+}
+
+#profile_picture img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 150px;
+}
+
+.intro_text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60%;
 }
 
 p {
-    color: #c8c8c8;
-}
-
-/* sections' structure */
-.main_subject {
-    display: grid;
-    justify-items: center;
-    align-items: center;
-}
-
-/* formations' section */
-#formations {
-    grid-template-rows: 0.30fr 1fr;
-}
-
-#formations .lists ul {
-    width: 75%;
-}
-
-#formations .lists li {
-    font-size: 20px;
+    color: #7f7f7f;
     text-align: justify;
 }
 
-/* skills's section */
-#skills {
-    grid-template-rows: 1fr 1fr;
-}
-
-.skill_title {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 30px;
-    height: 100%;
-    width: 100%;
-}
-
-.skill_title p {
-    font-size: 18px;
-}
-
-#skills .lists {
-    justify-content: flex-start;
-}
-
-
-/* lists */
-.lists {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    height: 100%;
-    width: 100%;
-}
-
-.lists ul {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 30px;
-    height: 100%;
-    width: 100%;
-}
-
-.lists ul li {
-    list-style-type: none;
-}
-
-/* lists of skills */
-#exp_list {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: repeat(3, 1fr);
-    justify-items: center;
-    align-items: center;
-    height: 40%;
-    width: 60%;
-}
-
-#exp_list li {
+.download_box {
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: #101010;
-    width: 100%;
-    height: 100%;
-    border-radius: 50px;
-    transition: 0.2s;
 }
 
-#exp_list li:hover {
-    background-color: #181818;
-    transition: 0.2s;
+.download_box img {
+    filter: invert(100%);
+    width: 20px;
 }
 
-/* projects' section */
-#projects {
-    grid-template-rows: 1fr 1fr;
-}
-
-#projects h2 {
-    display: flex;
-    justify-content: center;
-    align-items: flex-end;
-    width: 100%;
-    height: 100%;
-}
-
-.exp_pro {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-    width: 100%;
-    height: 100%;
-    padding: 15px;
-}
-
-.exp_pro p {
-    font-size: 16px;
-    text-align: justify;
-    width: 65%;
-}
-
-/* project screenshot */
-.screenshot {
-    width: 60%;
-    height: 50%;
-}
-
-.screenshot img {
-    object-fit: contain;
-    width: 100%;
-    height: 100%;
-}
-
-/* interests' section */
-#interests {
-    grid-template-rows: 1fr 1fr;
-}
-
-#interests h2 {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-    height: 100%;
-}
-
-#interests ul {
-    justify-content: flex-start;
-}
-
-#interests li {
-    font-size: 18px;
-}
-
-/* footer------------- */
-footer {
-    display: grid;
-    grid-template-rows: 0.25fr 1fr;
-}
-
-footer h2 {
-    display: flex;
-    align-items: flex-end;
-    justify-content: center;
-}
-
-footer li {
-    font-size: 18px;
-}
-
-/* social icons */
-footer .lists ul li img {
-    width: 30px;
-    height: 35px;
-    object-fit: contain;
-}
-
-#github_icon {
-    background-color: #ffffff;
-    width: 45px;
-    object-fit: cover;
-}
-
-#fb_icon {
-    background-color: #ffffff;
-    border-radius: 25px;
-    height: 29.5px;
-}
-
-footer .lists ul li {
+nav {
     display: flex;
     flex-direction: row;
     justify-content: center;
     align-items: center;
+    gap: 50px;
+}
+
+nav a {
+    text-decoration: none;
+    border: 1px solid #333333;
+    padding: 5px;
+    border-radius: 25px;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    transform: scale(1.1);
+    background-color: #1a1a1a;
+    transition: 0.2s;
+}
+
+/* main */
+main {
+    display: grid;
+    grid-template-rows: auto;
+    gap: 100px;
+}
+
+/* sections structure */
+.main_subject {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 60px;
+    width: 100%;
+    height: 100%;
+}
+
+/* about-me content structure */
+#about {
+    scroll-snap-align: center;
+}
+
+.about-me_content {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 10px;
+    width: 50%;
+}
+
+/* skill list */
+.item_list {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: auto;
+    gap: 5px;
+    width: 100%;
+    height: 100%;
+    list-style-type: none;
+}
+
+.item_list li {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #333333;
+    border-radius: 25px;
+    width: 100%;
+    height: 100%;
+    padding: 5px;
+    font-size: 14px;
+    color: #7f7f7f;
+}
+
+#interests-list {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
     gap: 15px;
 }
 
-/* ----------------------------- */
-/* RESPONSIVENESS */
-@media (max-width: 1024px) {
-    #projects {
-        grid-template-rows: 0.35fr 2fr;
+#interests-list li {
+    font-size: 16px;
+    color: #7f7f7f;
+}
+
+/* projects */
+#projects {
+    scroll-snap-align: center;
+}
+
+.projects_content {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 10px;
+    width: 100%;
+    height: 100%;
+}
+
+.projects_content h3,
+.projects_content p,
+.projects_content ul {
+    width: 50%;
+}
+
+.project_screenshot {
+    width: 100%;
+    height: 100%;
+}
+
+.project_screenshot img {
+    width: 50%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* contacts */
+#contacts {
+    scroll-snap-align: center;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+#contact_list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 1fr;
+    gap: 5px;
+    width: 50%;
+    height: 100%;
+    list-style-type: none;
+}
+
+.contact-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    border: 1px solid #333333;
+    border-radius: 25px;
+    width: 100%;
+    height: 100%;
+    padding: 5px;
+    font-size: 14px;
+    color: #7f7f7f;
+}
+
+.invert-img {
+    filter: invert(100%);
+}
+
+/* responsiveness */
+/* fix the grid on skill list awful display */
+@media (max-width: 1366px) {
+    .item_list {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(3, 1fr);
     }
 }
 
-@media (max-width: 768px) {
-    nav {
-        display: none;
-    }
-
-    #formations {
-        grid-template-rows: 0.5fr 1fr;
-    }
-
-    /* #exp_list {
-        width: 80%;
-    } */
-}
-
-@media (max-width: 684px) {
-    #exp_list {
-        width: 95%;
-        height: 65%;
+/* fix contact grid display */
+@media (max-width: 1136px) {
+    #contact_list {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(5, 1fr);
+        width: 50%;
+        gap: 15px;
     }
 }
 
-@media (max-width: 432px) {
+@media (max-width: 988px) {
 
-    /* header */
-    .title {
-        align-items: start;
-        padding: 15px;
-    }
-
-    .profile_picture {
-        align-self: center;
-    }
-
-    .intro {
+    /* set content on full width */
+    .intro_text,
+    .about-me_content,
+    #contact_list,
+    .projects_content h3,
+    .projects_content p {
         width: 100%;
     }
 
-    /* section's structure */
-    .main_subject {
-        padding: 15px;
+    /* reset the grid to 6 columns 2 rows */
+    .item_list {
+        grid-template-columns: repeat(6, 1fr);
+        grid-template-rows: auto;
     }
 
-    /* formations' section */
-    #formations {
-        grid-template-rows: 0.35fr 1fr;
-    }
-
-    #formations h2 {
-        text-align: center;
-    }
-
-    #formations .lists ul {
+    /* fix img width */
+    .project_screenshot img {
         width: 100%;
     }
+}
 
-    /* skills lists */
-    #exp_list {
-        width: 100%;
+/* device structure */
+@media (max-width: 436px) {
+    .item_list {
+        grid-template-columns: repeat(3, 1fr);
     }
 
-    #exp_list li {
-        border-radius: 15px;
-        font-size: 14px;
-    }
-
-    /* projects' section */
-    .exp_pro {
-        align-items: flex-start;
-    }
-
-    .exp_pro p {
-        width: 100%;
-    }
-
-    .screenshot {
-        width: 100%;
-        height: 100%;
-    }
-
-    /* interests' section */
-    #interests ul {
-        align-items: flex-start;
+    .projects_util {
+        grid-template-columns: repeat(6, 1fr);
     }
 }

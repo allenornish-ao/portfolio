@@ -9,21 +9,14 @@
 </head>
 
 <body>
-    <nav>
-        <a href="#intro">Introduction</a>
-        <a href="#formations">Formations et parcours</a>
-        <a href="#skills">Compétences</a>
-        <a href="#projects">Projets réalisés</a>
-        <a href="#interests">Centre d'intérèts</a>
-        <a href="#contacts">Contacts</a>
-    </nav>
     <header id="intro">
         <div class="title">
-            <div class="profile_picture">
+            <div id="profile_picture">
                 <img src="public/assets/images/profile_picture.JPG" alt="A picture of myself" />
             </div>
             <h1>RAJAONARISON Allen Ornish</h1>
-            <div class="intro">
+            <p>Portfolio / 2026</p>
+            <div class="intro_text">
                 <p>Étudiant en <strong>2<sup>e</sup> année en
                         Informatique de Gestion Génie Logiciel et Intelligence Artificielle</strong>
                     à l'ISPM.
@@ -32,37 +25,42 @@
                     à travers des projets web fonctionnels et créatifs.
                 </p>
             </div>
+            <div class="download_box">
+                <img src="public/assets/images/document.png" alt="File icon" />
+                <a href="public/assets/Ornish CV.pdf" download="CV_Ornish">
+                    Téléchager mon CV
+                </a>
+            </div>
+            <nav>
+                <a href="#about">À propos</a>
+                <a href="#projects">Projets réalisés</a>
+                <a href="#contacts">Contacts</a>
+            </nav>
         </div>
     </header>
 
     <main>
-        <!-- FORMATIONS ET PARCOURS ACADEM -->
-        <section class="main_subject" id="formations">
-            <h2>Formations et Parcours Académiques</h2>
-            <div class="lists">
-                <ul>
-                    <li>
-                        <strong>2025-2026:</strong>
-                        L1 en Informatique de Gestion Génie Logiciel et Intelligence Artificielle à l'ISPM
-                    </li>
-                    <li>
-                        <strong>2025:</strong> BAC: Lycée privée Notre Dame de Lourdes Fénérive-Est
-                    </li>
-                    <li>
-                        <strong>2022:</strong> BEPC: Lycée privée Notre Dame de Lourdes Fénérive-Est
-                    </li>
-                </ul>
+        <!-- ABOUT ME -->
+        <section class="main_subject" id="about">
+            <!-- INTRO TEXT -->
+            <div class="about-me_content">
+                <h2>À propos</h2>
+                <p>
+                    L'architecture des systèmes informatiques est un point indispensable
+                    dans le domaine du développement. C'est de là que réside tout le bon
+                    fonctionnement d'un système. En tant que développeur web, je me
+                    spécialise surtout dans la conception de backend de système robuste résilient.
+                </p>
             </div>
-        </section>
 
-        <!-- COMPETENCES -->
-        <section class="main_subject" id="skills">
-            <div class="skill_title">
+            <!-- SKILLS SHOWCASE -->
+            <div class="about-me_content">
                 <h2>Compétences</h2>
-                <p>Bases de la programmation, algorithmique, modélisation, et gestion de la base de données.</p>
-            </div>
-            <div class="lists">
-                <ul id="exp_list">
+                <p>
+                    Bases de la programmation, algorithmique, modélisation, et gestion
+                    des bases de données.
+                </p>
+                <ul class="item_list">
                     <li>HTML</li>
                     <li>CSS</li>
                     <li>JAVASCRIPT</li>
@@ -74,70 +72,94 @@
                     <li>Base de données</li>
                 </ul>
             </div>
+
+            <!-- INTERESTS -->
+            <div class="about-me_content">
+                <h2>Centres d'intérèts</h2>
+                <ul id="interests-list">
+                    <li>
+                        <strong>Musique (Beatmaking):</strong> Création de pistes instrumentales et rythmiques
+                    </li>
+                    <li>
+                        <strong>Vidéographie:</strong> Montage vidéo et post-production
+                    </li>
+                    <li>
+                        <strong>Sport:</strong> Basket-ball
+                    </li>
+                    <li><strong>Lecture</strong></li>
+                </ul>
+            </div>
+
         </section>
 
         <!-- PROJETS REALISES -->
         <section class="main_subject" id="projects">
             <h2>Projets Réalisés</h2>
-            <div class="exp_pro">
+
+            <div class="projects_content">
                 <h3>E-GESTION: Application web de gestion de stock de produits</h3>
-                <p>2026:</p>
-                <p>Développement et conception d'une application web permettant de gérer les stocks de produits d'une
-                    entreprise. Le projet a été conçu avec les langages <b>HTML, CSS, JAVASCRIPT</b> pour le frontend,
-                    et <b>PHP</b> pour le côté backend suivi de l'outil <b>MySQL</b> comme système de gestion de base de
-                    données.
+                <p><strong>2026:</strong></p>
+                <p>Développement et conception de la partie backend d'une application
+                    web permettant de gérer les stocks de produits d'une entreprise.
                 </p>
-                <div class="screenshot">
-                    <img src="public/assets/images/e-gestion_ss.png"
-                        alt="Capture d'écran de l'interface du projet E-GESTION" width="200" height="200" />
+                <ul class="item_list projects_util">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JAVASCRIPT</li>
+                    <li>PHP</li>
+                    <li>MySQL</li>
+                    <li>WAMPSERVER</li>
+                </ul>
+                <div class="project_screenshot">
+                    <img src="public/assets/images/e-gestion_ss.png" alt="E-GESTION interface">
                 </div>
             </div>
+
         </section>
 
-        <!-- CENTRES D'INTERETS -->
-        <section class="main_subject" id="interests">
-            <h2>Centres d'intérèts</h2>
-            <div class="lists">
-                <ul>
-                    <li>
-                        Musique (Beatmaking): Création de pistes instrumentales et rythmiques
-                    </li>
-                    <li>Vidéographie: Montage vidéo et post-production</li>
-                    <li>Sport: Basket-ball</li>
-                    <li>Lecture</li>
-                </ul>
-            </div>
-        </section>
     </main>
 
+    <!-- Contacts -->
     <footer id="contacts">
         <h2>Contacts</h2>
-        <div class="lists">
-            <ul>
-                <li>
-                    <img src="public/assets/images/whatsapp.png" alt="WhatsApp icon">
-                    +261 34 14 478 84
-                </li>
-                <li>
-                    <img src="public/assets/images/sociale.png" alt="Gmail icon">
-                    allenornish@gmail.com
-                </li>
-                <li>
-                    <img src="public/assets/images/github.png" alt="Github icon" id="github_icon" />
-                    <a href="https://github.com/allenornish-ao" target="_blank">allenornish-ao</a>
-                </li>
-                <li>
-                    <img src="public/assets/images/facebook.png" alt="facebook icon" id="fb_icon" />
-                    <a href="https://www.facebook.com/share/1CoVjEYPP1/" target="_blank">Allen Ornish</a>
-                </li>
-                <li>
-                    <img src="public/assets/images/instagram.png" alt="Instagram icon" />
-                    <a href="https://www.instagram.com/allenornish?dmpr=MXRzMnM0d2ljcDRpZA=="
-                        target="_blank">allenornish
+        <ul id="contact_list">
+            <li>
+                <div class="contact-item">
+                    <img src="public/assets/images/whatsapp.png" alt="WhatsApp icon" />
+                    <p>+261 34 14 478 84</p>
+                </div>
+            </li>
+            <li>
+                <div class="contact-item">
+                    <img src="public/assets/images/sociale.png" alt="Gmail icon" />
+                    <p>allenornish@gmail.com</p>
+                </div>
+            </li>
+            <li>
+                <div class="contact-item">
+                    <img src="public/assets/images/github.png" alt="Github icon" class="invert-img" />
+                    <a href="https://github.com/allenornish-ao" target="_blank">
+                        allenornish-ao
                     </a>
-                </li>
-            </ul>
-        </div>
+                </div>
+            </li>
+            <li>
+                <div class="contact-item">
+                    <img src="public/assets/images/facebook.png" alt="Facebook icon" class="invert-img" />
+                    <a href="https://www.facebook.com/share/1CoVjEYPP1/" target="_blank">
+                        allenornish.rajaonarison
+                    </a>
+                </div>
+            </li>
+            <li>
+                <div class="contact-item">
+                    <img src="public/assets/images/instagram.png" alt="Instagram icon" />
+                    <a href="https://www.instagram.com/allenornish?dmpr=MXRzMnM0d2ljcDRpZA==" target="_blank">
+                        @allenornish
+                    </a>
+                </div>
+            </li>
+        </ul>
     </footer>
 </body>
 
