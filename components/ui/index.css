@@ -24,7 +24,6 @@ body {
 
 html {
     scroll-behavior: smooth;
-    scroll-snap-type: y proximity;
 }
 
 html::-webkit-scrollbar {
@@ -143,6 +142,33 @@ main {
     width: 50%;
 }
 
+/* formations et exp-pro */
+.about-me_content .regular-list li {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 5px;
+}
+
+.formation_certificate a {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 5px;
+    text-decoration: none;
+    border: 1px solid #333333;
+    width: fit-content;
+    padding: 2px;
+    border-radius: 25px;
+    transition: 0.2s;
+}
+
+.formation_certificate a:hover {
+    background-color: #1a1a1a;
+    transition: 0.2s;
+}
+
 /* skill list */
 .item_list {
     display: grid;
@@ -178,6 +204,11 @@ main {
 .regular-list li {
     font-size: 16px;
     color: #7f7f7f;
+}
+
+/* quality list */
+#quality {
+    grid-template-columns: repeat(3, 1fr);
 }
 
 /* projects */
@@ -283,18 +314,34 @@ footer {
         grid-template-rows: auto;
     }
 
+    /* set quality's grid */
+    #quality {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
     /* fix img width */
     .project_screenshot img {
         width: 100%;
     }
+
+
 }
 
-/* device structure */
-@media (max-width: 436px) {
+/* fix grid display */
+@media (max-width: 760px) {
     .item_list {
         grid-template-columns: repeat(3, 1fr);
     }
 
+    /* fix quality's grid display */
+    #quality {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* fix grid display on device width */
+@media (max-width: 436px) {
     .projects_util {
         grid-template-columns: repeat(6, 1fr);
     }
