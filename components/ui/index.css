@@ -339,10 +339,23 @@ footer {
     }
 }
 
+/* fix img header cut off screen */
+@media (max-height: 464px) {
+    header {
+        margin-top: 5%;
+    }
+}
 
 /* fix grid display on device width */
 @media (max-width: 436px) {
     .projects_util {
         grid-template-columns: repeat(6, 1fr);
+    }
+}
+
+/* fix img header cut off screen */
+@media (max-height: 360px) {
+    header {
+        margin-top: 10%;
     }
 }
